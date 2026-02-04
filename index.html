@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw Survival Guide - Free PDF for Non-Technical Creators | DBCrypt0</title>
+    <meta name="description"
+        content="Get the free OpenClaw Survival Guide and learn how to master AI agents without losing your data. Trusted by 16,000+ creators.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="OpenClaw Survival Guide - Free PDF">
+    <meta property="og:description"
+        content="Master AI agents without the technical headaches. Free guide from DBCrypt0.">
+    <meta property="og:image" content="/public/openclaw-logo-text.png">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@DBCrypt0">
+    <meta name="twitter:title" content="OpenClaw Survival Guide - Free PDF">
+    <meta name="twitter:description"
+        content="Master AI agents without the technical headaches. Free guide from DBCrypt0.">
+    <meta name="twitter:image" content="/public/openclaw-logo-text.png">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism Effect */
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Neon Glow Effects */
+        .glow-purple {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.5),
+                0 0 40px rgba(139, 92, 246, 0.3);
+        }
+
+        .glow-cyan {
+            box-shadow: 0 0 20px rgba(0, 217, 255, 0.5),
+                0 0 40px rgba(0, 217, 255, 0.3);
+        }
+
+        .glow-red {
+            box-shadow: 0 0 20px rgba(255, 68, 68, 0.5),
+                0 0 40px rgba(255, 68, 68, 0.3);
+        }
+
+        /* Gradient Background */
+        .gradient-bg {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%);
+            position: relative;
+        }
+
+        .gradient-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(0, 217, 255, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        /* Button Styles */
+        .btn-primary {
+            background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+            border: 2px solid rgba(139, 92, 246, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.6),
+                0 0 60px rgba(139, 92, 246, 0.4);
+        }
+
+        /* Card Hover Effects */
+        .feature-card {
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.4);
+        }
+
+        /* Fade In Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .delay-1 {
+            animation-delay: 0.1s;
+            opacity: 0;
+        }
+
+        .delay-2 {
+            animation-delay: 0.2s;
+            opacity: 0;
+        }
+
+        .delay-3 {
+            animation-delay: 0.3s;
+            opacity: 0;
+        }
+
+        .delay-4 {
+            animation-delay: 0.4s;
+            opacity: 0;
+        }
+
+        /* Pulsing Glow Animation */
+        @keyframes pulse-glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+            }
+
+            50% {
+                box-shadow: 0 0 40px rgba(139, 92, 246, 0.8);
+            }
+        }
+
+        .pulse-glow {
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+
+        /* Icon Styles */
+        .icon-glow {
+            filter: drop-shadow(0 0 10px rgba(0, 217, 255, 0.6));
+        }
+
+        /* Hide scrollbar in iframe */
+        #inline-ac4g6AwuwurX8x7SaRhN {
+            overflow: hidden;
+            scrollbar-width: none;
+            /* Firefox */
+            -ms-overflow-style: none;
+            /* IE and Edge */
+        }
+
+        #inline-ac4g6AwuwurX8x7SaRhN::-webkit-scrollbar {
+            display: none;
+            /* Chrome, Safari, Opera */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="gradient-bg min-h-screen flex items-center justify-center px-4 py-20 relative">
+        <div class="max-w-6xl mx-auto text-center z-10">
+            <!-- Logo -->
+            <div class="mb-8 fade-in">
+                <img src="/public/openclaw-logo-text.png" alt="OpenClaw Logo"
+                    class="mx-auto h-24 md:h-32 lg:h-40 w-auto">
+            </div>
+
+            <!-- Headline -->
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 fade-in delay-1">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-cyan-400 to-purple-500">
+                    STOP NUKING YOUR AI AGENTS.
+                </span>
+            </h1>
+
+            <!-- Sub-headline -->
+            <p class="text-lg md:text-xl lg:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto fade-in delay-2">
+                The survival guide for non-technical creators to master OpenClaw without the technical headaches.
+            </p>
+
+            <!-- Lead Capture Form Container -->
+            <div class="max-w-2xl mx-auto mb-16 fade-in delay-3">
+                <div class="glass rounded-2xl p-8 md:p-12 glow-purple pulse-glow">
+                    <h3 class="text-2xl md:text-3xl font-bold text-center mb-6 text-white">
+                        Get Your Free Guide Now
+                    </h3>
+                    <p class="text-center text-gray-400 mb-8">
+                        Enter your details below to receive the OpenClaw Survival Guide instantly.
+                    </p>
+
+                    <!-- HighLevel Form Iframe -->
+                    <div class="relative overflow-hidden" style="min-height: 400px; width: 100%;">
+                        <iframe src="https://api.leadconnectorhq.com/widget/form/ac4g6AwuwurX8x7SaRhN"
+                            style="width:calc(100% + 20px);height:400px;border:none;border-radius:8px;overflow:hidden !important;margin-right:-20px;"
+                            id="inline-ac4g6AwuwurX8x7SaRhN" data-layout="{'id':'INLINE'}"
+                            data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated"
+                            data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value=""
+                            data-form-name="OpenClaw Survival Guide" data-height="400"
+                            data-layout-iframe-id="inline-ac4g6AwuwurX8x7SaRhN" data-form-id="ac4g6AwuwurX8x7SaRhN"
+                            title="OpenClaw Survival Guide" scrolling="no">
+                        </iframe>
+                    </div>
+                    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alfred Story Section -->
+    <section class="py-20 px-4 bg-[#1a1a1a]">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass rounded-2xl p-8 md:p-12 border-l-4 border-red-500">
+                <!-- Warning Icon -->
+                <div class="text-6xl mb-6 icon-glow">⚠️</div>
+
+                <!-- Header -->
+                <h2
+                    class="text-3xl md:text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-cyan-400">
+                    The Ghost in the Machine: The Alfred Story
+                </h2>
+
+                <!-- Sub-headline -->
+                <p class="text-xl md:text-2xl text-gray-300 mb-8 font-semibold">
+                    Why I almost walked away from AI agents forever.
+                </p>
+
+                <!-- Story Content -->
+                <div class="space-y-6 text-gray-300 text-base md:text-lg leading-relaxed">
+                    <p>
+                        Last week, I had it all figured out. I had a custom-built agent named <span
+                            class="text-cyan-400 font-semibold">Alfred</span>. He knew my brand, my business goals, and
+                        my schedule. We were winning.
+                    </p>
+
+                    <p>
+                        Then, the <span class="text-red-500 font-bold italic">"Context Crash"</span> happened.
+                    </p>
+
+                    <p>
+                        In a single session, Alfred, the assistant I'd spent <span class="font-semibold">dozens of hours
+                            "training"</span>, just... <span class="text-red-400">forgot</span>. He lost the keys. He
+                        lost the memories. He lost the 10-year business history I'd fed him. I wasn't talking to my
+                        partner anymore; I was talking to a blank terminal.
+                    </p>
+
+                    <p class="text-xl font-bold text-white">
+                        That's the moment I realized: Most people are setting up AI to fail.
+                    </p>
+
+                    <p>
+                        If you're relying on "chat history" as your memory, you're one token-limit away from a
+                        lobotomized assistant. I built this <span class="text-purple-400 font-semibold">OpenClaw
+                            Survival Guide</span> so you never have to experience that "Alfred Moment."
+                    </p>
+
+                    <p
+                        class="bg-gradient-to-r from-purple-900/30 to-cyan-900/30 p-6 rounded-lg border border-purple-500/30">
+                        <span class="text-cyan-400 font-bold">Inside this guide</span>, you'll learn the exact <span
+                            class="font-semibold">"Snapshot & Sync"</span> system I use now to ensure your agent's
+                        memory is written in <span class="text-white font-bold">stone</span>, not sand.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Inside Section -->
+    <section class="py-20 px-4 bg-[#0a0a0a]">
+        <div class="max-w-6xl mx-auto">
+            <h2
+                class="text-3xl md:text-5xl font-bold text-center mb-16 text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-400">
+                What's Inside
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                <!-- Card 1: Hostinger Hack -->
+                <div class="glass rounded-2xl p-8 feature-card border border-purple-500/30">
+                    <div class="text-5xl mb-4 icon-glow">🖥️</div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">The Hostinger Hack</h3>
+                    <p class="text-gray-400 text-lg">Run your agent for <span
+                            class="text-cyan-400 font-bold">$0.00/month</span></p>
+                </div>
+
+                <!-- Card 2: Grok Blueprint -->
+                <div class="glass rounded-2xl p-8 feature-card border border-cyan-500/30">
+                    <div class="text-5xl mb-4 icon-glow">⚡</div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">The Grok Blueprint</h3>
+                    <p class="text-gray-400 text-lg">Set up your first agent in <span
+                            class="text-purple-400 font-bold">10 minutes</span></p>
+                </div>
+
+                <!-- Card 3: Context Mastery -->
+                <div class="glass rounded-2xl p-8 feature-card border border-red-500/30">
+                    <div class="text-5xl mb-4 icon-glow">🧠</div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">Context Mastery</h3>
+                    <p class="text-gray-400 text-lg">Never lose your agent's <span
+                            class="text-red-400 font-bold">memory</span> again</p>
+                </div>
+
+                <!-- Card 4: Automated Backups -->
+                <div class="glass rounded-2xl p-8 feature-card border border-purple-500/30">
+                    <div class="text-5xl mb-4 icon-glow">💾</div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">Automated Backups</h3>
+                    <p class="text-gray-400 text-lg">The <span class="text-cyan-400 font-bold">"Snapshot & Sync"</span>
+                        system</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="py-20 px-4 bg-[#1a1a1a]">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass rounded-2xl p-8 md:p-12 text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8 text-gray-300">Trusted by Creators Worldwide</h2>
+
+                <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+                    <!-- Twitter/X Stat -->
+                    <div class="flex items-center gap-4">
+                        <svg class="w-12 h-12 text-cyan-400" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                        <div class="text-left">
+                            <div class="text-3xl md:text-4xl font-bold text-white">16,000+</div>
+                            <div class="text-gray-400">Twitter/X Followers</div>
+                        </div>
+                    </div>
+
+                    <!-- YouTube Stat -->
+                    <div class="flex items-center gap-4">
+                        <svg class="w-12 h-12 text-red-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                        </svg>
+                        <div class="text-left">
+                            <div class="text-3xl md:text-4xl font-bold text-white">5,000+</div>
+                            <div class="text-gray-400">YouTube Subscribers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 bg-[#0a0a0a] border-t border-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <!-- Logo -->
+                <div>
+                    <img src="/public/logo.png" alt="DBCrypt0 Logo" class="h-12 w-auto">
+                </div>
+
+                <!-- Links -->
+                <div class="flex flex-wrap items-center justify-center gap-6 text-gray-400">
+                    <a href="https://www.dbcrypt0.com" class="hover:text-cyan-400 transition-colors">Main Website</a>
+                    <a href="https://x.com/DBCrypt0" class="hover:text-cyan-400 transition-colors">Twitter/X</a>
+                    <a href="https://youtube.com/@DBCryptoCorner?sub_confirmation=1"
+                        class="hover:text-cyan-400 transition-colors">YouTube</a>
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-gray-500 text-sm">
+                    © 2026 DBCrypt0. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

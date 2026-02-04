@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You! - OpenClaw Survival Guide | DBCrypt0</title>
+    <meta name="description"
+        content="Your OpenClaw Survival Guide is on its way! Check your inbox and get ready to master AI agents.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Thank You - OpenClaw Survival Guide">
+    <meta property="og:description" content="Your guide is on its way! Check your inbox.">
+    <meta property="og:image" content="/public/openclaw-logo-text.png">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@DBCrypt0">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism Effect */
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Neon Glow Effects */
+        .glow-purple {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.5),
+                0 0 40px rgba(139, 92, 246, 0.3);
+        }
+
+        .glow-cyan {
+            box-shadow: 0 0 20px rgba(0, 217, 255, 0.5),
+                0 0 40px rgba(0, 217, 255, 0.3);
+        }
+
+        /* Gradient Background */
+        .gradient-bg {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%);
+            position: relative;
+        }
+
+        .gradient-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        /* Button Styles */
+        .btn-primary {
+            background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+            border: 2px solid rgba(139, 92, 246, 0.5);
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 0.75rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.6),
+                0 0 60px rgba(139, 92, 246, 0.4);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #00d9ff 0%, #0099cc 100%);
+            border: 2px solid rgba(0, 217, 255, 0.5);
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 0.75rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px rgba(0, 217, 255, 0.6),
+                0 0 60px rgba(0, 217, 255, 0.4);
+        }
+
+        /* Fade In Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .delay-1 {
+            animation-delay: 0.1s;
+            opacity: 0;
+        }
+
+        .delay-2 {
+            animation-delay: 0.2s;
+            opacity: 0;
+        }
+
+        .delay-3 {
+            animation-delay: 0.3s;
+            opacity: 0;
+        }
+
+        .delay-4 {
+            animation-delay: 0.4s;
+            opacity: 0;
+        }
+
+        /* Rocket Animation */
+        @keyframes rocket-launch {
+            0% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(-10deg);
+            }
+
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+        }
+
+        .rocket-animate {
+            animation: rocket-launch 2s ease-in-out infinite;
+            display: inline-block;
+        }
+
+        /* Video Container */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 1rem;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Success Message Section -->
+    <section class="gradient-bg min-h-screen flex items-center justify-center px-4 py-20 relative">
+        <div class="max-w-4xl mx-auto text-center z-10">
+            <!-- Rocket Icon -->
+            <div class="text-8xl mb-6 rocket-animate fade-in">🚀</div>
+
+            <!-- Header -->
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 fade-in delay-1">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 via-cyan-400 to-purple-500">
+                    Mission Accomplished.
+                </span>
+            </h1>
+
+            <h2 class="text-2xl md:text-3xl font-semibold mb-8 text-white fade-in delay-2">
+                Your Guide is Inbound!
+            </h2>
+
+            <!-- Instructions -->
+            <div class="glass rounded-2xl p-8 md:p-10 mb-12 fade-in delay-3">
+                <p class="text-lg md:text-xl text-gray-300 mb-4">
+                    Check your inbox. The <span class="text-cyan-400 font-semibold">"OpenClaw Survival Guide"</span> has
+                    been dispatched.
+                </p>
+                <p class="text-sm md:text-base text-gray-400">
+                    If you don't see it in 5 minutes, check your <span class="font-semibold">Junk/Spam</span> folder and
+                    drag it to your Primary tab. You don't want to miss the context-saving tips inside.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- While You Wait Section -->
+    <section class="py-20 px-4 bg-[#1a1a1a]">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-white">
+                While You Wait for the PDF...
+            </h2>
+
+            <p class="text-lg md:text-xl text-gray-300 mb-8 text-center max-w-3xl mx-auto">
+                Don't let your AI end up like Alfred. I've already done the hard work of failing, losing data, and
+                rebuilding from scratch. If you haven't watched the full walkthrough of how I set up my OpenClaw
+                environment for maximum performance and <span class="text-red-400 font-bold">$0.00 "lobotomy"
+                    risk</span>, watch it now:
+            </p>
+
+            <!-- YouTube Video Placeholder -->
+            <div class="glass rounded-2xl p-6 md:p-8 mb-12">
+                <div class="video-container">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center">
+                            <svg class="w-20 h-20 mx-auto mb-4 text-red-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                            <p class="text-gray-400">YouTube tutorial video will be embedded here</p>
+                            <p class="text-xs text-gray-500 mt-2">Add your video embed code to replace this placeholder
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Essentials Section -->
+    <section class="py-20 px-4 bg-[#0a0a0a]">
+        <div class="max-w-5xl mx-auto">
+            <h2
+                class="text-3xl md:text-4xl font-bold text-center mb-12 text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-400">
+                The Essentials
+            </h2>
+
+            <div class="space-y-8">
+                <!-- Card 1: Hostinger -->
+                <div class="glass rounded-2xl p-8 md:p-10 border border-purple-500/30 glow-purple">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4 text-white">
+                        Secure Your Infrastructure <span class="text-purple-400">(20% Off)</span>
+                    </h3>
+                    <p class="text-gray-300 text-lg mb-6">
+                        To run a serious agent, you need a serious host. I run my entire setup on <span
+                            class="font-semibold text-cyan-400">Hostinger VPS</span>. It's the best price-to-performance
+                        ratio I've found.
+                    </p>
+                    <a href="https://www.hostinger.com/cart?product=vps%3Avps_kvm_4&period=12&referral_type=cart_link&REFERRALCODE=VJADABOSTK1Y&referral_id=019c297f-adc4-72bc-bf80-51d3782d99b1"
+                        class="btn-primary" target="_blank" rel="noopener noreferrer">
+                        Get 20% Off Hostinger Hosting
+                    </a>
+                    <p class="text-sm text-gray-500 mt-4">
+                        (Use the link above to support the channel and get the best deal on your VPS.)
+                    </p>
+                </div>
+
+                <!-- Card 2: Join the Conversation -->
+                <div class="glass rounded-2xl p-8 md:p-10 border border-cyan-500/30 glow-cyan">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4 text-white">
+                        Join the Conversation
+                    </h3>
+                    <p class="text-gray-300 text-lg mb-6">
+                        I'm posting daily updates on AI strategy, OpenClaw optimizations, and the pivot to <span
+                            class="font-semibold text-purple-400">"Creator-Centric AI"</span> on Twitter and YouTube.
+                        Let's connect:
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://x.com/DBCrypt0" class="btn-secondary flex items-center justify-center gap-2"
+                            target="_blank" rel="noopener noreferrer">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                            Follow on Twitter/X
+                        </a>
+                        <a href="https://youtube.com/@DBCryptoCorner?sub_confirmation=1"
+                            class="btn-primary flex items-center justify-center gap-2" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                            Subscribe on YouTube
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Next Section -->
+    <section class="py-20 px-4 bg-[#1a1a1a]">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass rounded-2xl p-8 md:p-10">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6 text-white">What's Next?</h2>
+                <p class="text-gray-300 text-lg mb-6">
+                    Keep an eye on your email. Over the next few days, I'm going to send you a few <span
+                        class="text-purple-400 font-semibold">"Pro-Tips"</span> that didn't make it into the guide,
+                    specifically around <span class="font-semibold">Automations</span> and <span
+                        class="font-semibold">Custom Soul Settings</span> to make your agent actually sound like you.
+                </p>
+                <div class="border-t border-gray-700 pt-6 mt-6">
+                    <p class="text-gray-400 text-lg mb-2">See you on the other side,</p>
+                    <p
+                        class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500">
+                        — Dave (DBCrypt0)
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 bg-[#0a0a0a] border-t border-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <!-- Logo -->
+                <div>
+                    <img src="/public/logo.png" alt="DBCrypt0 Logo" class="h-12 w-auto">
+                </div>
+
+                <!-- Links -->
+                <div class="flex flex-wrap items-center justify-center gap-6 text-gray-400">
+                    <a href="https://www.dbcrypt0.com" class="hover:text-cyan-400 transition-colors">Main Website</a>
+                    <a href="https://x.com/DBCrypt0" class="hover:text-cyan-400 transition-colors">Twitter/X</a>
+                    <a href="https://youtube.com/@DBCryptoCorner?sub_confirmation=1"
+                        class="hover:text-cyan-400 transition-colors">YouTube</a>
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-gray-500 text-sm">
+                    © 2026 DBCrypt0. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
